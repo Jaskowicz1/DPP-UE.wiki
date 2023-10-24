@@ -1,4 +1,4 @@
-## Binding to an event
+## Binding an event
 
 Binding a function to an event is essential for listening to events (such as `on_slashcommand`, `on_ready`, and so on). You can bind a function to an event like so:
 
