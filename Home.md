@@ -6,4 +6,14 @@ DPP-UE is DPP (A Discord Bot Library made in C++) in Unreal Engine! It's made to
 
 DPP-UE is available in Blueprints and C++! This means, if you'd like to write everything yourself, you can freely interact with DPP without using all the methods located in ClusterObject
 
+## Supported Operating Systems
+
+### Windows
+
+**Windows** is one of the main target platform for this, as Unreal Engine is very much built for Windows. Most, if not all, game developers using Unreal Engine are in **Windows** (including myself).
+
+### Linux
+
+The other target platform is **Linux**. With D++ being heavily used on Linux/Unix, it only makes sense to also support DPP-UE on Linux, allowing Linux Dedicated Servers.
+
 
