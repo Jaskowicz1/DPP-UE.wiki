@@ -1,5 +1,7 @@
 # Welcome to the DPP-UE wiki!
 
+Here, you'll find information on how to use DPP-UE in Blueprints and C++ (soon).
+
 ## What is DPP-UE?
 
 DPP-UE is DPP (A Discord Bot Library made in C++) in Unreal Engine! It's made to integrate all the features from DPP into Unreal, allowing you to use bots in dedicated servers, games, anything inside Unreal! It also means you can use webhooks too!
