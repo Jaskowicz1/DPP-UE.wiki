@@ -1,6 +1,6 @@
 ## Binding an event
 
-Binding a function to an event is essential for listening to events (such as `on_slashcommand`, `on_ready`, and so on). You can bind a function to an event like so:
+Binding to an event is essential for listening to events (such as `on_slashcommand`, `on_ready`, and so on). You can bind a function to an event like so:
 
 ![bind_on_ready](https://github.com/Jaskowicz1/DPP-UE/assets/46899449/32775180-0b4d-4762-9025-ad29a7f08a11)
 
