@@ -1,4 +1,4 @@
-## Setting the bot's status
+# Setting the bot's status
 
 Setting the bot status is very easy! You just need these nodes.
 
