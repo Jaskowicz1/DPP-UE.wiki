@@ -7,7 +7,7 @@ Commands are an essential part to a bot! You can register one at a time, or mult
 
 ***
 
-This is how you register one at a time.
+This is how you register a single command at a time.
 
 ![register_slashcommand_one](https://github.com/Jaskowicz1/DPP-UE/assets/46899449/60d5de7b-5a60-4742-84a8-a0cdcdd980a0)
 
