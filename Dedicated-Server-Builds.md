@@ -55,13 +55,13 @@ The essential parts here is that you make sure the `public class` matches the na
 
 Now, you should be able to build.
 
-## Making sure it built the server binaries
-
-Open up your project's folder and open `Binaries->PLATFORM_NAME` and see if you have `DPPTestingBotServer` there. If not, something went wrong. Otherwise, congratulations, you're nearly done! What this did was make the binaries for the server, so you specify the server as a target platform to build as.
-
 ## Actually making the server now
 
-Open your project and navigate to `Platforms` (to the right of the Play button). From here, you can hover over your target platform and select `Server`. Now, you can select `Package Project` and select where you want to package the server to.
+Open your project and navigate to `Platforms` (to the right of the Play button). From here, you can hover over your target platform and select `DppTestingBotServer` (it'll be the same name of the `target.cs` file you made). Now, you can select `Package Project` and select where you want to package the server to.
+
+![package_config](https://github.com/Jaskowicz1/DPP-UE/assets/46899449/a3bbb7d0-6444-4ef9-8db7-1c1abbad1a8c)
+
+This may also take a while to complete.
 
 ## Bringing the bot online
 
