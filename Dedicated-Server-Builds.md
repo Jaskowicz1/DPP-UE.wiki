@@ -14,7 +14,9 @@ First, you'll need to create the actual project. You need to make a C++ project 
 
 ## Adding the plugin
 
-Once the project has loaded, you'll want to add DPP-UE to your `Plugins` folder (located where your project files are). If you added DPP-UE from the GitHub Repo, you'll need to open the project's SLN file and build the project.
+**NOTE: If you install the plugin from Unreal's Marketplace then you don't have to do this step.**
+
+Once the project has loaded, you'll want to add DPP-UE to your `Plugins` folder (located where your project files are). Now, you'll need to open the project's SLN file and build the project.
 
 ## Making a quick test bot
 
