@@ -24,11 +24,11 @@ Now, you want to go back into your project, go to `Edit->Plugins->Discord` and e
 
 Then, create an empty map (we'll call it `TestMap`) and open it. Add some bot code into your TestMap (you can use the [first bot example](https://github.com/Jaskowicz1/DPP-UE/wiki/The-Basics#creating-your-first-bot) for this). Then, go to `Edit->Project Setings->Maps & Modes`. Hit the Advanced dropdown under `Default Maps` and change the `Server Default Map` to `TestMap`.
 
-I advise hitting Play in `TestMap` and making sure your bot comes alive!
-
-You may also need to add `TestMap` in `Edit->Project Settings->Packaging`, hit the Advanced dropdown under `Packaging` and add your map to the `List of maps to include in a packaged build`. You can hit the three dots to locate the map file.
+You also need to add `TestMap` in `Edit->Project Settings->Packaging`, hit the Advanced dropdown under `Packaging` and add your map to the `List of maps to include in a packaged build`. You can hit the three dots to locate the map file.
 
 ![map_packaging](https://github.com/Jaskowicz1/DPP-UE/assets/46899449/36fba8db-ec78-4537-a33f-e0ab04b2eb72)
+
+I advise hitting Play in `TestMap` and making sure your bot comes alive!
 
 ## Preparing to make the Server
 
@@ -65,6 +65,8 @@ This may also take a while to complete.
 
 ## Bringing the bot online
 
-Once the server has packaged, you can open the server in that location and the bot should come online!
+Once the server has packaged, open up the directory where you built the server and create a shortcut of your exported file. You'll want to ammend `-log` to the run command (on windows, this is `Target:`) and then hit `OK`. Then, you can run that and you should see your bot start!
+
+![headless_bot](https://github.com/Jaskowicz1/DPP-UE/assets/46899449/5aab37d7-382f-4bf1-ba68-fcd1b578e500)
 
 I hope this was helpful!
