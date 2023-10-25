@@ -1,3 +1,5 @@
+# Registering Slash Commands
+
 Commands are an essential part to a bot! You can register one at a time, or multiple in an array!
 
 **NOTE: Currently, bots can only bulk register commands globally.**
