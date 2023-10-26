@@ -68,9 +68,13 @@ Open your project and navigate to `Platforms` (to the right of the Play button).
 
 This may also take a while to complete as it has to create new binaries.
 
+### Linux Troubleshooting
+
+At the moment, I constantly get the error `Failed to cook /Game/TestMap for platform LinuxServer. It imports class /Script/DppUE.ClusterObject, which is in a module that is not available on the platform.` when packaging for servers on Linux. This is something I am completely unsure of so, if you can find a fix, make a PR! Otherwise, you'll have to create linux dedicated servers from Windows using cross-compile.
+
 ## Bringing the bot online
 
-Once the server has packaged, open up the directory where you built the server and create a shortcut of your exported file. You'll want to ammend `-log` to the run command (on windows, this is `Target:`) and then hit `OK`. Then, you can run that and you should see your bot start!
+Once the server has packaged, open up the directory where you built the server and create a shortcut of your exported file. You'll want to amend `-log` to the run command (on windows, this is `Target:`) and then hit `OK`. Then, you can run that and you should see your bot start!
 
 ![headless_bot](https://github.com/Jaskowicz1/DPP-UE/assets/46899449/5aab37d7-382f-4bf1-ba68-fcd1b578e500)
 
