@@ -62,7 +62,7 @@ Let your IDE/terminal compile all the binaries (this should be around 700-800, i
 
 ## Actually making the server now
 
-Open your project and navigate to `Platforms` (to the right of the Play button). From here, you can hover over your target platform (on Linux, be careful which type you select. You should ideally avoid the ARMv64 version unless you **really** need it) and select `DPPTestingBotServer` (it'll be the same name of the `target.cs` file you made). Now, you can select `Package Project` and select where you want to package the server to.
+Open your project and navigate to `Platforms` (to the right of the Play button). From here, you can hover over your target platform (on Linux, be careful which type you select. You should ideally avoid the Arm64 version unless you **really** need it) and select `DPPTestingBotServer` (it'll be the same name of the `target.cs` file you made). Now, you can select `Package Project` and select where you want to package the server to.
 
 ![package_config](https://github.com/Jaskowicz1/DPP-UE/assets/46899449/a3bbb7d0-6444-4ef9-8db7-1c1abbad1a8c)
 
