@@ -32,11 +32,7 @@ I advise hitting Play in `TestMap` and making sure your bot comes alive!
 
 ## Preparing to make the Server
 
-After making sure that your bot runs, go ahead and close your project and open the .sln. You'll want to go ahead an switch the profile from `Development Editor` to `Development Server`. Then, hit `Build->Build Solution`.
-
-This may take some time.
-
-If this doesn't work, you'll need to open the project in a File Explorer, Go to `Source` and duplicate the `DPPTestingBot.Target.cs` file. Name the duplicated file `DppTestingBotServer.Target.cs`. Then, open your IDE again, right click the `Source` folder and click `Add->Existing Item`, then find the new file you made. Once that's added, open the file. You'll need to change it to something like this:
+After making sure that your bot runs, go ahead and close your project. Then, navigate to your project's directory using the file explorer. Go to `Source` and duplicate the `DPPTestingBotEditor.Target.cs` file (If your project is named different, it will be `<PROJECT_NAME>Editor.Target.cs`. Name this file `DPPTestingBotServer.Target.cs`. Now, open this file with an IDE or text editor and change any instance of `Editor` to `Server`. It should look something like this:
 
 ```
 public class DPPTestingBotServerTarget : TargetRules
@@ -51,17 +47,26 @@ public class DPPTestingBotServerTarget : TargetRules
 }
 ```
 
-The essential parts here is that you make sure the `public class` matches the name of the file, and `public <name>(TargetInfo Target) matches the name of the `public class`. The other essential part is that the type is `TargetType.Server`.
+Now, save that and close it. Now you're going to need to build the binaries required to package a server.
 
-Now, you should be able to build.
+### Windows
+
+In the project's directory, open the .sln file (this will be name `<PROJECT_NAME>.sln`). You'll want to go ahead an switch the profile from `Development Editor` to `Development Server`. Then, hit `Build->Build Solution`.
+
+### Linux
+
+Open terminal and navigate to your project's directory. Once you're there, you'll want to do `make UnrealServer`. If this throws an error like `error: duplicate symbol: operator new(unsigned long)`, head to your project's directory again and delete the `Binaries` and `Intermediate` folder. Then, open the Project again. It may ask you to "remake the editor" (something about the Target file) but it'll only do a small compile so say yes. Then, open the project and follow the steps below.
+
+
+Let your IDE/terminal compile all the binaries (this should be around 700-800, it may get bigger in the future). This can take a while!
 
 ## Actually making the server now
 
-Open your project and navigate to `Platforms` (to the right of the Play button). From here, you can hover over your target platform and select `DppTestingBotServer` (it'll be the same name of the `target.cs` file you made). Now, you can select `Package Project` and select where you want to package the server to.
+Open your project and navigate to `Platforms` (to the right of the Play button). From here, you can hover over your target platform (on Linux, be careful which type you select. You should ideally avoid the ARMv64 version unless you **really** need it) and select `DPPTestingBotServer` (it'll be the same name of the `target.cs` file you made). Now, you can select `Package Project` and select where you want to package the server to.
 
 ![package_config](https://github.com/Jaskowicz1/DPP-UE/assets/46899449/a3bbb7d0-6444-4ef9-8db7-1c1abbad1a8c)
 
-This may also take a while to complete.
+This may also take a while to complete as it has to create new binaries.
 
 ## Bringing the bot online
 
